@@ -1,2 +1,2 @@
-URL to my repository is: 
-Command to download repository is: 
+URL to my repository is: https://github.com/rajcina/kontrolka
+Command to download repository is: git clone 
